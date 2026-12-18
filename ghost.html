@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>鬼刀 GHOSTBLADE · 非官方粉丝介绍站</title>
+  <meta name="description" content="WLOP 漫画《鬼刀》的非官方粉丝介绍页面：作品简介、人物图鉴、原画画廊与作者介绍。" />
+  <meta name="theme-color" content="#07090d" />
+  <meta property="og:title" content="鬼刀 GHOSTBLADE · 非官方粉丝介绍" />
+  <meta property="og:description" content="走进《鬼刀》的幻想世界：人物、原画与作者。" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="img/hero.jpg" />
+  <link rel="stylesheet" href="ghost.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="鬼刀 GHOSTBLADE，回到顶部">
+        <span class="brand__cn">鬼刀</span>
+        <span class="brand__rule" aria-hidden="true"></span>
+        <span class="brand__en">GHOSTBLADE</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false" aria-label="打开导航菜单">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="主导航">
+        <a href="#about"><i>01</i>作品简介</a>
+        <a href="#characters"><i>02</i>人物图鉴</a>
+        <a href="#gallery"><i>03</i>画廊</a>
+        <a href="#author"><i>04</i>作者</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="eyebrow">非官方粉丝作品介绍 · FAN PROJECT</p>
+        <h1 class="hero__title">鬼刀</h1>
+        <p class="hero__en">GHOSTBLADE</p>
+        <p class="hero__lead">
+          冰川封存了一位女孩的来历，也封存了一个国度的恐惧。<br />
+          刀锋与羽翼之间，有人以光影写下漫长的幻想。
+        </p>
+        <p class="hero__note">以上导语为本页原创撰写，并非原作台词。</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#about">探索作品 <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#gallery">进入画廊</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="向下滚动到作品简介">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span>SCROLL</span>
+      </a>
+      <p class="hero__credit">原画 © WLOP（王凌）｜本站为非商业粉丝向介绍页面</p>
+    </section>
+
+    <!-- 作品简介 -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-head__idx"><span>01</span> 作品简介</p>
+          <h2 class="sec-head__title">一部慢下来的长篇</h2>
+        </div>
+
+        <div class="about">
+          <div class="about__text">
+            <p class="reveal">
+              《鬼刀》（GhostBlade）是插画师 <strong>WLOP（王凌）</strong> 创作的奇幻漫画。
+              故事发生在名为诺拉的大陆，以冰公主海琴烟、北漠公主风玲等人的命运为线索，
+              在王国、族群与刀锋之间展开。
+            </p>
+            <p class="reveal">
+              它更接近一部“用画讲故事”的作品：厚涂的光影、电影般的构图、近乎肖像画的角色特写，
+              让每一格都具备独立的观赏性。文字克制，情绪却浓，阅读时更像在翻一本画集。
+            </p>
+            <p class="reveal">
+              对第一次接触的读者来说，可以从人物与画面入手：先记住几张脸，
+              再顺着她们的处境去理解这个世界。节奏偏慢，适合安静地看。
+            </p>
+            <ul class="about__points reveal">
+              <li><span>题材</span>奇幻 / 群像 / 成长</li>
+              <li><span>作者</span>WLOP（王凌），业余时间持续创作</li>
+              <li><span>看点什么</span>光影、服饰与人物情绪</li>
+            </ul>
+          </div>
+
+          <figure class="about__figures reveal">
+            <div class="about__main">
+              <img src="img/12.jpg" width="1280" height="2704" alt="黑色长裙的长辫女子站在高窗与炉火之间" loading="lazy" />
+            </div>
+            <div class="about__sub">
+              <img src="img/07.jpg" width="1280" height="2252" alt="白裙女子坐在高处，身后是天使浮雕与巨大圆窗" loading="lazy" />
+            </div>
+            <figcaption>原画 © WLOP｜作品名与创作年份待核实</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 人物图鉴 -->
+    <section class="section section--tight" id="characters">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-head__idx"><span>02</span> 人物图鉴</p>
+          <h2 class="sec-head__title">先记住几张脸</h2>
+          <p class="sec-head__desc">点击人物查看档案。仅整理公开的角色背景，不含后续剧情。</p>
+        </div>
+
+        <div class="chars">
+          <article class="char reveal">
+            <button class="char__btn" type="button" data-char="haqinyan" aria-haspopup="dialog">
+              <span class="char__media"><img src="img/char-haqinyan.jpg" width="900" height="1432" alt="银发女子侧影，头戴金叶冠饰，佩戴蓝色宝石吊坠" loading="lazy" /></span>
+              <span class="char__meta">
+                <span class="char__name">海琴烟</span>
+                <span class="char__role">冰公主 · 羽族</span>
+                <span class="char__more">查看档案 <i aria-hidden="true">→</i></span>
+              </span>
+            </button>
+          </article>
+
+          <article class="char reveal">
+            <button class="char__btn" type="button" data-char="fengling" aria-haspopup="dialog">
+              <span class="char__media"><img src="img/char-fengling.jpg" width="900" height="1328" alt="黑发女子头戴金冠，怀抱幼狮，肩部配有金属兽首" loading="lazy" /></span>
+              <span class="char__meta">
+                <span class="char__name">风玲</span>
+                <span class="char__role">北漠公主 · 风翡翠</span>
+                <span class="char__more">查看档案 <i aria-hidden="true">→</i></span>
+              </span>
+            </button>
+          </article>
+
+          <article class="char char--wide reveal">
+            <button class="char__btn char__btn--wide" type="button" data-char="ghostblade" aria-haspopup="dialog">
+              <span class="char__media char__media--wide">
+                <img src="img/ghostblade.jpg" width="800" height="995" alt="身披暗色铠甲的身影背对镜头，背负双刃，俯瞰燃烧的城邦" loading="lazy" />
+              </span>
+              <span class="char__meta char__meta--wide">
+                <span class="char__role">同名持刀者 · 黑刃</span>
+                <span class="char__name">鬼刀</span>
+                <span class="char__excerpt">
+                  背对城邦，也背对所有人的期待。他的来历在公开资料里说法不一，
+                  本页只保留能够确认的部分，其余留白。
+                </span>
+                <span class="char__more">查看档案 <i aria-hidden="true">→</i></span>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 画廊 -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-head__idx"><span>03</span> 原画画廊</p>
+          <h2 class="sec-head__title">把画面放大，才看得见光</h2>
+          <p class="sec-head__desc">点击任意画作查看大图；支持 ← → 切换、Esc 关闭，手机可左右滑动。</p>
+        </div>
+
+        <div class="gallery" id="galleryGrid" aria-label="原画画廊"></div>
+
+        <p class="note reveal">
+          以上画作均来自站主提供的 WLOP 作品截屏，已裁去手机界面，保留原画 “by WLOP” 水印；
+          具体作品名、创作年份尚未逐一核实，因此不作标注。
+        </p>
+      </div>
+    </section>
+
+    <!-- 作者 -->
+    <section class="section" id="author">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-head__idx"><span>04</span> 作者</p>
+          <h2 class="sec-head__title">十年，一支笔，一部慢下来的长篇</h2>
+        </div>
+
+        <div class="author">
+          <div class="author__text">
+            <p class="reveal">
+              WLOP，本名王凌，来自香港的数字插画师。程序员的职业背景之外，
+              他靠自学走进绘画，习惯在业余时间里一点点推进自己的故事。
+            </p>
+            <p class="reveal">
+              2014 年起，他开始连载《鬼刀》。厚涂的笔触、舞台般的打光、
+              人物眼神里的情绪，让作品在没有密集台词的情况下依然能被记住。
+              已出版《鬼刀》系列典藏画集，另著有《云虫》《夭梦》等作品。
+            </p>
+            <p class="reveal small">
+              以上信息据公开资料整理；平台链接建议上线前再点开核对一次。
+            </p>
+          </div>
+
+          <div class="author__links reveal">
+            <p class="author__label">官方发布平台</p>
+            <ul>
+              <li><a href="https://www.artstation.com/wlop" target="_blank" rel="noopener noreferrer">ArtStation <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.deviantart.com/wlop" target="_blank" rel="noopener noreferrer">DeviantArt <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.patreon.com/wlop" target="_blank" rel="noopener noreferrer">Patreon <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://x.com/wlopwangling" target="_blank" rel="noopener noreferrer">X（Twitter） <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__cn">鬼刀</p>
+        <p class="footer__en">GHOSTBLADE · FAN PAGE</p>
+      </div>
+      <div class="footer__notes">
+        <p>本站为<strong>非官方粉丝介绍页面</strong>，与作者及出版方无隶属关系。</p>
+        <p>《鬼刀》作品、角色与原画版权归 WLOP 及相应权利人所有；页面图片来自站主提供的截图素材，仅作介绍展示，不作商用。</p>
+        <p class="footer__meta">素材署名：原画 © WLOP（王凌）｜页面设计与文案：本站原创｜2026</p>
+      </div>
+      <a class="footer__top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- 人物档案弹窗 -->
+  <div class="modal" id="charModal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="charModalName" aria-describedby="charModalDesc">
+      <button class="modal__close" id="charModalClose" type="button" aria-label="关闭人物档案">×</button>
+      <div class="modal__media" id="charModalMedia">
+        <img id="charModalImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+      </div>
+      <div class="modal__body">
+        <p class="kicker"><span aria-hidden="true">◆</span> 人物档案 / <span id="charModalNo">01</span></p>
+        <h3 id="charModalName"></h3>
+        <p class="modal__role" id="charModalRole"></p>
+        <p class="modal__desc" id="charModalDesc"></p>
+        <dl class="facts" id="charModalFacts"></dl>
+        <ul class="tags" id="charModalTags"></ul>
+        <p class="modal__hint">以上为角色背景设定整理，不涉及后续剧情走向。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 大图查看器 -->
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="关闭大图">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+      <figcaption>
+        <span class="lightbox__cap" id="lbCap">作品名待核实</span>
+        <span class="lightbox__count" id="lbCount"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="下一张">›</button>
+  </div>
+
+  <script src="ghost.js"></script>
+</body>
+</html>
